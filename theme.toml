@@ -1,0 +1,500 @@
+# ╔══════════════════════════════════════════╗
+# ║ ░▀█▀░█▀▀░█▀█░▀█▀░█▀█░░░█▀▄░░░█▀▄░▄▀▄░█░█ ║
+# ║ ░░█░░▀▀█░█▀▀░░█░░█░█░░░█░█░░░█▀▄░█/█░▄▀▄ ║
+# ║ ░░▀░░▀▀▀░▀░░░▀▀▀░▀░▀░░░▀▀░░░░▀▀░░░▀░░▀░▀ ║
+# ╚══════════════════════════════════════════╝
+# ━━━━━━━━━━━━━━━━━━━━━   GitHub Profile ━━━━━━━━━━━━━━━━━━━━━
+# 🤸 Name:       Aaron-Samuel Hauck
+# 🔗 URL:        https://github.com/aaronedev
+# 📨 Email:      code@aar.one
+# 🌐 Website:    https://aar.one
+# ⚡ Username:   aaronedev
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+# ====================================================
+# TAILSPIN ADVANCED LOG THEME
+# ====================================================
+
+# Theme metadata
+[theme]
+name = "Advanced Log Highlighter"
+description = "A comprehensive theme for system logs with enhanced syntax highlighting"
+version = "1.1.0"
+author = "Aaron-Samuel Hauck"
+
+# Global settings
+[settings]
+default_fg = "white"
+default_bg = "black"
+
+# ====================================================
+# BASIC FORMATTERS
+# ====================================================
+[dates]
+date = { fg = "magenta" }
+time = { fg = "blue" }
+zone = { fg = "red" }
+# separator = { faint = true }
+style = { fg = "black", bg = "black", faint = true }
+[date]
+style = { fg = "magenta" }
+
+[pointer]
+number = { fg = "green" }
+letter = { fg = "blue" }
+separator = { fg = "black" }
+separator_token = "a"
+x = { fg = "red" }
+
+# ====================================================
+# KEYWORDS
+# ====================================================
+
+# Success indicators
+[[keywords]]
+words = [
+  'installed',
+  'successful',
+  'success',
+  'completed',
+  'done',
+  'upgraded',
+  'true',
+]
+style = { fg = "green", bold = true }
+
+# Success/Positive indicators (GREEN)
+[[keywords]]
+words = [
+  'confirmed',
+  'selected',
+  'INFO',
+  'using',
+  'Using',
+  'Local:',
+  'Network:',
+  'ready in',
+  'selected install directory',
+  'using wget backend',
+  'receive',
+]
+style = { fg = "green", bold = true }
+
+# Warning/Unsupported indicators (YELLOW)
+[[keywords]]
+words = [
+  'unsupported',
+  'WARNING',
+  'reserved',
+  'not sharing path',
+  'EBADENGINE',
+  'deprecated',
+  'Unsupported engine',
+  'W:',
+  'fixme',
+]
+style = { fg = "yellow", italic = true, bold = true }
+
+# Error/Implementation issues (RED)
+[[keywords]]
+words = [
+  'fixme',
+  'stub',
+  'not implemented',
+  'Unimplemented',
+  'FIXME',
+  'not implemented!',
+]
+style = { fg = "red", italic = true, bold = true }
+
+# Process/Action indicators (BLUE)
+[[keywords]]
+words = [
+  'downloading',
+  'extracting',
+  'fetching',
+  'removing',
+  'fetching remote resource',
+  'pressure-vessel-wrap',
+]
+style = { fg = "blue", bold = true }
+
+[[keywords]]
+words = [
+'foreign',
+'foreign key',
+'unknown',
+'unrecognized',
+'unsupported',
+]
+style = { fg = "yellow", italic = true }
+
+# Warning indicators
+[[keywords]]
+words = ['uninstalled', 'removed']
+style = { fg = "red", italic = true, bold = true }
+
+# Error indicators
+[[keywords]]
+words = ['null', 'false', 'failed', 'Missing', 'ERROR', 'FAILED', 'WARNING']
+style = { fg = "red", italic = true, bold = true }
+
+# Process indicators
+[[keywords]]
+words = [
+  'transaction',
+  'started',
+  'starting',
+  'synchronizing',
+  'transaction started',
+  'transaction completed',
+  'worker',
+]
+style = { fg = "blue", bold = true }
+
+# HTTP methods
+[[keywords]]
+words = [
+  'GET',
+  'POST',
+  'PUT',
+  'DELETE',
+  'PATCH',
+  'HEAD',
+  'OPTIONS',
+  'TRACE',
+  'CONNECT',
+]
+style = { fg = "blue", bold = true }
+
+# System components
+[[keywords]]
+words = [
+  'ALPM',
+  'PACMAN',
+'SCRIPTLET',
+  'ALPM-SCRIPTLET',
+  'kernel',
+  'firmware',
+  'module',
+  'configuration',
+  'build hook',
+  'npm',
+  'vite',
+  'esbuild',
+  'node',
+]
+style = { fg = "cyan", bold = true }
+
+# Process actions
+[[keywords]]
+words = [
+  'running',
+  'Creating',
+  'symlink',
+  'Building',
+  'Starting',
+  'Running',
+  'build',
+  'hook',
+  'default',
+  'configuration',
+  'preset',
+  'image',
+]
+style = { fg = "blue" }
+
+[[user]]
+words = [
+'aaronedev',
+'github',
+'github.com',
+'github.com/aaronedev',
+'gitlab',
+'gitlab.com',
+]
+style = { fg = "brigh_blue", italic = true }
+# ====================================================
+# REGULAR EXPRESSIONS
+# ====================================================
+
+# ==== DEVELOPMENT AND JS SPECIFIC ====
+
+# Symbols (Vite/Node)
+[[regexps]]
+regex = '➜|✘|✔|(!)'
+style = { fg = "yellow", bold = true }
+
+# Package versions with @ (e.g. @1.4.8)
+[[regexps]]
+regex = '@\d+\.\d+\.\d+(?:-[a-zA-Z0-9.-]+)*'
+style = { fg = "magenta", italic = true }
+
+# Path with line and column numbers
+[[regexps]]
+regex = '(\/[a-zA-Z0-9._\-\/]+):(\d+):(\d+)'
+style = { fg = "green", underline = true }
+
+# ==== NUMBERS AND IDENTIFIERS ====
+
+# Numbers (integers and decimals)
+[[regexps]]
+regex = '\b\d+(\.\d+)?\b'
+style = { fg = "cyan", bold = true }
+
+# UUIDs (all versions)
+[[regexps]]
+regex = '\b[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}\b'
+style = { fg = "red", bold = true }
+
+# Pointer addresses (e.g. 0x7ffeefbff5c8)
+[[regexps]]
+regex = '\b0x[0-9a-fA-F]+\b'
+style = { fg = "yellow", bold = true }
+
+# Unix process IDs (e.g. pid: 1234)
+[[regexps]]
+regex = '\bpid:?\s*(\d+)\b'
+style = { fg = "green", bold = true }
+
+# Thread IDs
+[[regexps]]
+regex = '\btid:?\s*(\d+)\b'
+style = { fg = "green", italic = true }
+
+# ==== NETWORK RELATED ====
+
+# URLs (http and https)
+[[regexps]]
+regex = '(https?://[\w./?=&%-]+)'
+style = { fg = "blue", underline = true }
+
+# IPv4 addresses
+[[regexps]]
+regex = '\b(?:\d{1,3}\.){3}\d{1,3}\b'
+style = { fg = "magenta", bold = true }
+
+# IPv6 addresses
+[[regexps]]
+regex = '\b(?:[0-9a-fA-F]{1,4}:){7}[0-9a-fA-F]{1,4}\b'
+style = { fg = "magenta", bold = true, italic = true }
+
+# MAC addresses
+[[regexps]]
+regex = '\b(?:[0-9A-Fa-f]{2}[:-]){5}(?:[0-9A-Fa-f]{2})\b'
+style = { fg = "cyan", underline = true }
+
+# Ports
+[[regexps]]
+regex = ':\d{1,5}\b'
+style = { fg = "yellow" }
+
+# ==== FILE SYSTEM RELATED ====
+
+# Unix file paths (e.g. /usr/local/bin)
+[[regexps]]
+regex = '\b(/(?:[\w.-]+/)*[\w.-]+)\b'
+style = { fg = "green" }
+
+# Directory paths (useful for watching folder changes)
+[[regexps]]
+regex = '\b(/(?:[\w.-]+/)+)\b'
+style = { fg = "blue", underline = true }
+
+# Windows file paths
+[[regexps]]
+regex = '\b[A-Za-z]:\\(?:[^\s\\/:*?"<>|]+\\)*[^\s\\/:*?"<>|]+\b'
+style = { fg = "green", underline = true }
+
+# Configuration file paths
+[[regexps]]
+regex = '/(?:[a-zA-Z0-9_-]+/)*[a-zA-Z0-9._-]+\.(?:conf|json|yml|yaml|xml|ini|toml)\b'
+style = { fg = "cyan", underline = true }
+
+# System file paths
+[[regexps]]
+regex = '/(?:boot|etc|usr|var|opt|lib|bin)/(?:[a-zA-Z0-9_-]+/)*[a-zA-Z0-9._-]+\b'
+style = { fg = "green", underline = true }
+
+# Symbolic links
+[[regexps]]
+regex = 'Created symlink .+ → .+'
+style = { fg = "blue", underline = true }
+
+# File size units
+[[regexps]]
+regex = '\b(\d+(?:\.\d+)?(?:KiB|MiB|GiB|TiB|PiB|EiB|KB|MB|GB|TB|PB|EB))\b'
+style = { fg = "cyan", bold = true }
+
+# ==== PACKAGE MANAGEMENT ====
+
+# Package versions (e.g., 3.3.0-1, 1:0.83-2)
+[[regexps]]
+regex = '\b\d+(?::\d+)*\.\d+(?:\.\d+)*(?:-\d+)*\b'
+style = { fg = "yellow", bold = true }
+
+# Package names with status
+[[regexps]]
+regex = '(installed|reinstalled|removed)\s+([a-zA-Z0-9_.-]+)'
+style = { fg = "cyan", italic = true }
+
+# Hooks (e.g., 30-systemd-update.hook)
+[[regexps]]
+regex = '\w+(?:-\w+)*\.hook'
+style = { fg = "magenta", bold = true }
+
+# Pacman operations (e.g., -S, -R, -D)
+[[regexps]]
+regex = 'pacman -[A-Za-z]+(?:\s+-[A-Za-z]+)*'
+style = { fg = "yellow", bold = true }
+
+# Package categories (e.g., extra/, core/)
+[[regexps]]
+regex = '(?:extra|core|community|multilib|testing)/[a-zA-Z0-9_.-]+'
+style = { fg = "magenta", italic = true }
+
+# Version numbers and build targets (e.g., 6.13.2-arch1-1)
+[[regexps]]
+regex = '\d+\.\d+\.\d+(?:-[a-zA-Z0-9.-]+)*'
+style = { fg = "yellow", bold = true }
+
+# Build hooks
+[[regexps]]
+regex = '\[(?:base|udev|autodetect|modconf|keyboard|keymap|consolefont|block|filesystems|fsck|microcode)\]'
+style = { fg = "magenta", bold = true }
+
+# ==== SYSTEMD AND SERVICES ====
+
+# Systemd services and targets
+[[regexps]]
+regex = '\/systemd\/(?:user|system)\/[a-zA-Z0-9.-]+\.[a-zA-Z]+'
+style = { fg = "green", underline = true }
+
+# Systemd service status
+[[regexps]]
+regex = '\b(active|inactive|failed|running|dead|exited|loaded|not-found)\b'
+style = { fg = "cyan", bold = true }
+
+# User/group creation messages
+[[regexps]]
+regex = 'Creating (?:user|group) .+ with [GU]ID \d+'
+style = { fg = "green", italic = true }
+
+# ==== TIMESTAMPS AND LOGGING ====
+
+# ISO 8601 timestamps
+[[regexps]]
+regex = '\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:[.,]\d+)?(?:[+-]\d{2}:?\d{2}|Z)?'
+style = { fg = "blue", bold = true }
+
+# Common log timestamps
+[[regexps]]
+regex = '\[\d{2}/[A-Za-z]{3}/\d{4}:\d{2}:\d{2}:\d{2} [+-]\d{4}\]'
+style = { fg = "blue" }
+
+# ALPM-SCRIPTLET with custom brackets
+[[regexps]]
+regex = '\[ALPM-SCRIPTLET\]'
+style = { fg = "blue", bold = true }
+
+# Log levels
+[[regexps]]
+regex = '''\\b(TRACE|DEBUG|INFO|NOTICE|WARN|WARNING|ERROR|FATAL|CRITICAL)\\b'''
+style = { fg = "magenta", bold = true }
+
+# ==== GENERAL FORMATTING ====
+
+# Text inside quotes
+[[regexps]]
+regex = '"([^"]*)"'
+style = { fg = "yellow", italic = true }
+
+# Single quotes
+[[regexps]]
+regex = """'([^']*)'|`([^`]*)`"""
+style = { fg = "yellow", italic = true }
+
+# Key-value pairs (e.g. key=value)
+[[regexps]]
+regex = '''\\b(\\w+)=([^\\s]+)\\b'''
+style = { fg = "cyan", italic = true }
+
+# JSON-like key-value pairs
+[[regexps]]
+regex = '"(\w+)":\s*(?:"([^"]*)"|\d+|true|false|null)'
+style = { fg = "cyan", italic = true }
+
+# Arrow indicators and important symbols
+[[regexps]]
+regex = '(?:→|⇒|\=\>|<=|>=|->)'
+style = { fg = "yellow", bold = true }
+
+# Warning messages
+[[regexps]]
+regex = 'WARNING:.*$'
+style = { fg = "red", bold = true }
+
+# Error messages
+[[regexps]]
+regex = 'ERROR:.*$'
+style = { fg = "red", bold = true, underline = true }
+
+# Exception and stacktrace markers
+[[regexps]]
+regex = '(?:Exception|Error|Traceback)(?:\s*\([^\)]*\))?:'
+style = { fg = "red", bold = true, underline = true }
+
+# Durations and time measurements
+[[regexps]]
+regex = '\b\d+(?:\.\d+)?(?:ms|s|m|h|d)\b'
+style = { fg = "magenta", bold = true }
+
+# Memory addresses in stack traces
+[[regexps]]
+regex = '(?:at|from) 0x[0-9a-fA-F]+'
+style = { fg = "yellow" }
+
+# ==== CLOUD AND CONTAINER SPECIFIC ====
+
+# Docker container IDs
+[[regexps]]
+regex = '\b[0-9a-f]{12}\b'
+style = { fg = "cyan", italic = true }
+
+# Kubernetes resource names
+[[regexps]]
+regex = '(?:pod|deployment|service|configmap|secret|namespace)/[a-z0-9.-]+'
+style = { fg = "blue", italic = true }
+
+# AWS resource identifiers
+[[regexps]]
+regex = '(?:i-[0-9a-f]{8,17}|vpc-[0-9a-f]{8,17}|subnet-[0-9a-f]{8,17}|ami-[0-9a-f]{8,17}|vol-[0-9a-f]{8,17})'
+style = { fg = "magenta", underline = true }
+
+# ====================================================
+# CUSTOM HANDLERS
+# ====================================================
+
+# Language-specific error messages
+[[regexps]]
+regex = '(?:Syntax error|TypeError|ReferenceError|ValueError|IndexError|KeyError)(?:: .+)?$'
+style = { fg = "red", bold = true, underline = true }
+
+# Git commits
+[[regexps]]
+regex = '\b[0-9a-f]{7,40}\b'
+style = { fg = "yellow", italic = true }
+
+# Environment variables
+[[regexps]]
+regex = '\$[A-Z_][A-Z0-9_]*'
+style = { fg = "green", italic = true }
+
+# Function calls
+[[regexps]]
+regex = '\b\w+\((?:[^()]|\([^()]*\))*\)'
+style = { fg = "blue", italic = true }
+
+# HTML/XML tags
+[[regexps]]
+regex = '''</?[a-zA-Z0-9_:-]+(?:\s+[a-zA-Z0-9_:-]+(?:=(?:"[^"]*"|\'[^\']*\'|[^\'"\s]+))?)*\s*/?>|&[a-zA-Z0-9#]+;'''
+style = { fg = "cyan" }
