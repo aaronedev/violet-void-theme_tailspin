@@ -12,3 +12,7 @@ cp theme.toml ~/.config/tailspin/
 ## License
 
 MIT
+
+---
+
+Part of the [Violet Void Theme Monorepo](https://github.com/aaronedev/violet-void-monorepo).
